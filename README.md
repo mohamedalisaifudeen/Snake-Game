@@ -32,4 +32,4 @@ The game ends when the snake collides with the wall or with itself.
 1. Make sure you have **Python 3.10+** installed on your system.
 2. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/snake-game.git
+   git clone https://github.com/mohamedalisaifudeen/Snake-Game/tree/main
